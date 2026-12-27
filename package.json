@@ -37,7 +37,7 @@
     "oxlint-tsgolint": "7.0.2004",
     "publint": "^0.3.25",
     "typescript": "6.0.3",
-    "vite": "8.3.4",
+    "vite": "8.3.7",
     "vitest": "5.0.5"
   }
 }
